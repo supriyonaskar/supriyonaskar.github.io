@@ -1,0 +1,13 @@
+github_users:
+  - supriyonaskar
+
+repo_description_lines_max: 2
+
+github_repos:
+  - supriyonaskar/supriyonaskar.github.io
+  - supriyonaskar/MOF-Binder-Composite
+  - supriyonaskar/Nanostruc_nucelicacid
+  - supriyonaskar/Pysimm_by_SN 
+  - supriyonaskar/RadonPy 
+  - supriyonaskar/modified_polymatic 
+  - supriyonaskar/mdtraj

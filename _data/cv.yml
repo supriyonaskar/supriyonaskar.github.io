@@ -1,0 +1,71 @@
+- title: General Information
+  type: map
+  contents:
+  - name: Full Name
+    value: Supriyo Naskar
+  - name: Nationality
+    value: Indian  
+  - name: Email
+    value: naskars@mpip-mainz.mpg.de; supriyo199331@gmail.com
+  - name: Mobile
+    value: (+91)-8240-930-445 
+  - name: Languages
+    value: English (fluent), Bengali (native), Hindi (fluent)
+
+
+- title: Areas of research
+  type: list
+  contents:
+  - Statistical Physics    
+  - Soft Condensed Matter
+  - Computational Physics
+  - Biological Physics
+  - Polymer Science
+  - Material Science  
+
+
+
+
+- title: Work Experience
+  type: time_table
+  contents:
+  - title: 'Postdoctoral research fellow at Max Planck Institute for Polymer Research'
+    year: 2023 - now
+    location: Germany
+    description:
+            - 'Advised by   <a href="https://www.mpip-mainz.mpg.de/en/kremer/director" target="_blank"><b>Prof. Kurt Kremer</b></a>'
+            - 'Coarse-grained Modelling of IDPs'
+  - title: 'Postdoctoral research fellow at Centre national de la recherche scientifique'
+    year: 2022 - 2023
+    location: France
+    description:
+            - 'Advised by <a href="https://scholar.google.fr/citations?user=QNfwyjgAAAAJ&hl=fr" target="_blank"><b>Prof. Guillaume Maurin</b></a>'
+            - 'Computational Modelling of Mixed-matrix membranes'
+  - title: 'Research Associate at Indian Institute of Science'
+    year: 2021 - 2022
+    location: Bangalore, India
+    description:
+            - 'Advised by <a href="http://www.physics.iisc.ernet.in/~maiti/" target="_blank"><b>Prof. Prabal K. Maiti</b></a>'
+            - 'Working on self-assembly of bio-soft materials'
+
+
+
+- title: Education
+  type: time_table
+  contents:
+  - title: Indian Institute of Science Bangalore – Ph.D. in Multiscale modelling of nucleic acid nanostructures
+    year: 2016 - 2021
+    location: Bangalore, India
+    description: 
+    - 'Advised by <a href="http://www.physics.iisc.ernet.in/~maiti/" target="_blank"><b>Prof. Prabal K. Maiti</b></a>'
+  - title: Indian Institute of Technology Bombay – M.Sc. in Physics
+    year: 2014 - 2016
+    location: Mumbai, India
+    description: 
+          - 'Advised by <a href="https://sites.google.com/view/thbioiitb/" target="_blank"><b>Prof. Mithun K. Mitra</b></a>'
+  - title: Presidency University Kolkata –  B.Sc. in Physics
+    year: 2011 - 2014
+    location: Kolkata, India
+    description:
+          - 'Physics (Major), Chemistry, Biology'
+
